@@ -41,7 +41,11 @@
 
   function renderFromHash() {
     let id = location.hash.slice(1);
-    if (id === 'topic-multimodal-understanding') id = 'topic-video-understanding-and-reasoning';
+    if (id === 'topic-video-understanding-and-reasoning' || id === 'topic-audio-visual-learning') {
+      id = 'topic-multimodal-understanding';
+    } else if (id === 'topic-embodied-and-gui-agents') {
+      id = 'topic-robotics';
+    }
     for (const link of topicLinks) {
       if (link.hash.slice(1) === id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
