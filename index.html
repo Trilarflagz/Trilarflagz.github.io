@@ -181,14 +181,20 @@
                   <heading role="heading" aria-level="2">Publications and Preprints</heading>
                   <a href="https://scholar.google.com/citations?user=kSKlaQIAAAAJ&amp;hl=en" aria-label="Full publication list on Google Scholar">[Full List]</a>
                   <div id="publication-controls" hidden>
-                    <div class="publication-filter" role="group" aria-label="Filter publications">
+                    <nav class="publication-filter" aria-label="Filter publications">
                       <strong>Filter:</strong>
-                      <button type="button" data-view="selected" aria-controls="publication-list" aria-pressed="true">Show selected</button> /
-                      <button type="button" data-view="date" aria-controls="publication-list" aria-pressed="false" title="Sort by first public release, newest first">Show by date</button> /
-                      <button type="button" data-view="topic" aria-controls="publication-list" aria-pressed="false">Show by topic</button>
-                    </div>
+                      <a href="#publications-selected" data-view="selected" aria-controls="publication-list" aria-current="true">Show selected</a> /
+                      <a href="#publications-date" data-view="date" aria-controls="publication-list">Show by date</a> /
+                      <a href="#publications-topic" data-view="topic" aria-controls="publication-list">Show by topic</a>
+                    </nav>
                     <nav class="publication-topics" aria-label="Research Topics">
-                      <strong>Research Topics:</strong> <span id="topic-links"></span>
+                      <strong>Research Topics:</strong>
+                      <span id="topic-links">
+                        <a href="#topic-multimodal-understanding" aria-label="Multimodal Understanding"><span>Multimodal Understanding</span><span class="compact-topic">Multimodal</span></a> /
+                        <a href="#topic-language-model-reasoning" aria-label="LLM Reasoning"><span>LLM Reasoning</span><span class="compact-topic">LLMs</span></a> /
+                        <a href="#topic-embodied-and-gui-agents" aria-label="Robotics &amp; GUI Agents"><span>Robotics &amp; GUI Agents</span><span class="compact-topic">Agents</span></a> /
+                        <a href="#topic-video-generation" aria-label="Video Generation"><span>Video Generation</span><span class="compact-topic">Video Gen.</span></a>
+                      </span>
                     </nav>
                   </div>
                   <div style="font-size:small;margin-top:4px;">
@@ -203,7 +209,7 @@
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-bottom:-20px;">
             <tbody id="publication-list">
 
-              <tr data-date="2026-08-03" data-topic="Video Understanding and Reasoning" data-selected>
+              <tr data-date="2026-08-03" data-topic="multimodal-understanding" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="AdaThinkV/static/images/teaser.png" alt="AdaThinkV qualitative comparison">
                 </td>
@@ -224,7 +230,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2025-12-04" data-topic="Video Understanding and Reasoning" data-selected>
+              <tr data-date="2025-12-04" data-topic="multimodal-understanding" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/videomem.png" alt="VideoMem framework overview (Figure 2)">
                 </td>
@@ -233,17 +239,17 @@
                   <div class="pub-authors">
                     Hongbo Jin<sup>*</sup>, <strong>Jingqi Tian</strong><sup>*</sup>, Jiayu Ding<sup>*</sup>, Qiaoman Zhang, Wenhao Zhang, Siyi Xie, Yang Liu, Sijie Cheng<sup>&dagger;</sup>
                   </div>
-                  <em><strong style="color:red">Findings of EMNLP 2026</strong></em>
+                  <em><strong style="color:red">MNLP 2026</strong></em>
                   <div class="pub-links">
                     <a href="https://aclanthology.org/2026.findings-emnlp.100.pdf">[Paper]</a>
-                    <a href="https://aclanthology.org/2026.findings-emnlp.100/">[ACL Anthology]</a>
+                    <a href="https://aclanthology.org/2026.findings-emnlp.100/">[Project Page]</a>
                     <a class="cite-link" href="citations/videomem.bib" title="Cite VideoMem (BibTeX)" aria-label="Show BibTeX citation for VideoMem" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose VideoMem, an adaptive memory management framework for ultra-long video understanding.
                 </td>
               </tr>
 
-              <tr data-date="2026-05-07" data-topic="Video Understanding and Reasoning" data-selected>
+              <tr data-date="2026-05-07" data-topic="multimodal-understanding" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/visd.png" alt="visd">
                 </td>
@@ -264,7 +270,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2025-12-23" data-topic="Audio-Visual Learning" data-selected>
+              <tr data-date="2025-12-23" data-topic="multimodal-understanding" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/ddavs.png" alt="ddavs">
                 </td>
@@ -288,7 +294,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-05-28" data-topic="Embodied and GUI Agents" data-selected>
+              <tr data-date="2026-05-28" data-topic="embodied-and-gui-agents" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/safe-pruner.png" alt="SAFE-Pruner framework overview">
                 </td>
@@ -309,7 +315,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-11-23" data-topic="Embodied and GUI Agents" data-selected>
+              <tr data-date="2026-11-23" data-topic="embodied-and-gui-agents" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/rmr-vla.png" alt="RMR-VLA tracking a hidden target across memory updates">
                 </td>
@@ -328,7 +334,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-11-30" data-topic="Video Understanding and Reasoning" data-selected>
+              <tr data-date="2026-11-30" data-topic="multimodal-understanding" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/diffrac.png" alt="DiffRAC architecture for counting repeated actions">
                 </td>
@@ -347,7 +353,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-09-30" data-topic="Audio-Visual Learning">
+              <tr data-date="2026-09-30" data-topic="multimodal-understanding">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/op-cad.png" alt="OP-CAD Figure 2: training framework overview">
                 </td>
@@ -366,7 +372,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-05-25" data-topic="Language Model Reasoning" data-selected>
+              <tr data-date="2026-05-25" data-topic="language-model-reasoning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/context-cot.png" alt="Context-CoT data synthesis and filtering pipeline">
                 </td>
@@ -385,7 +391,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2025-12-21" data-topic="Video Generation">
+              <tr data-date="2025-12-21" data-topic="video-generation">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/mag.png" alt="Memorize-and-Generate framework overview">
                 </td>
@@ -407,7 +413,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2024-12-02" data-topic="Embodied and GUI Agents" data-selected>
+              <tr data-date="2024-12-02" data-topic="embodied-and-gui-agents" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/ponder.png" alt="Ponder &amp; Press GUI agent framework">
                 </td>
@@ -416,7 +422,7 @@
                   <div class="pub-authors">
                     Yiqin Wang<sup>*</sup>, Haoji Zhang<sup>*</sup>, <strong>Jingqi Tian</strong>, Yansong Tang<sup>&dagger;</sup>
                   </div>
-                  <em><strong style="color:red">Findings of ACL 2025</strong></em>
+                  <em><strong style="color:red">ACL 2025</strong></em>
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2412.01268">[arXiv]</a>
                     <a href="https://aclanthology.org/2025.findings-acl.76/">[Paper]</a>
@@ -429,7 +435,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-05-05" data-topic="Language Model Reasoning">
+              <tr data-date="2026-05-05" data-topic="language-model-reasoning">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/dgpo.webp" alt="DGPO pipeline for token-level credit assignment" loading="lazy">
                 </td>
@@ -448,7 +454,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-05-26" data-topic="Language Model Reasoning">
+              <tr data-date="2026-05-26" data-topic="language-model-reasoning">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/contextguard.webp" alt="ContextGuard self-auditing pipeline" loading="lazy">
                 </td>
@@ -467,7 +473,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-12-01" data-topic="Video Generation">
+              <tr data-date="2026-12-01" data-topic="video-generation">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/cohereworld.webp" alt="CohereWorld training with branched trajectories and camera loops" loading="lazy">
                 </td>
@@ -487,7 +493,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-11-27" data-topic="Embodied and GUI Agents">
+              <tr data-date="2026-11-27" data-topic="embodied-and-gui-agents">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/robomite.webp" alt="Examples of the four cross-task dependencies in RoboMite" loading="lazy">
                 </td>
@@ -506,7 +512,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-11-27" data-topic="Language Model Reasoning">
+              <tr data-date="2026-11-27" data-topic="language-model-reasoning">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/cot-factory.webp" alt="CoT-Factory pipeline for reconstructing reasoning in agent trajectories" loading="lazy">
                 </td>
@@ -525,7 +531,7 @@
                 </td>
               </tr>
 
-              <tr data-date="2026-11-24" data-topic="Audio-Visual Learning">
+              <tr data-date="2026-11-24" data-topic="multimodal-understanding">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/omniharness-rsi.webp" alt="OmniHarness-RSI framework for selecting modalities and locating evidence" loading="lazy">
                 </td>
