@@ -75,7 +75,7 @@
             <tbody>
               <tr>
                 <td style="padding:10px;width:30%;max-width:30%" align="center">
-                  <img style="width:40%;max-width:40%" src="images/Tsinghua_University_Logo.svg" alt="dise">
+                  <img style="width:40%;max-width:40%" src="images/Tsinghua_University_Logo.svg" alt="Ponder &amp; Press GUI agent framework">
                 </td>
                 <td width="75%" valign="center" style="padding-left:0px">
                   <papertitle>Tsinghua University, 2025.09 - Now</papertitle>
@@ -93,7 +93,7 @@
 
               <tr>
                 <td style="padding:10px;width:30%;max-width:30%" align="center">
-                  <img style="width:40%;max-width:40%" src="images/scu_logo.png" alt="dise">
+                  <img style="width:40%;max-width:40%" src="images/scu_logo.png" alt="Ponder &amp; Press GUI agent framework">
                 </td>
                 <td width="75%" valign="center" style="padding-left:0px">
                   <papertitle>Sichuan University, 2021.09 - 2025.06</papertitle>
@@ -172,13 +172,25 @@
           </table>
 
 
-          <!-- Recent Selected Publications -->
+          <!-- Publications and Preprints -->
          <table
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-bottom:-20px;">
             <tbody>
               <tr>
                 <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading>Recent Publications</heading>
+                  <heading role="heading" aria-level="2">Publications and Preprints</heading>
+                  <a href="https://scholar.google.com/citations?user=kSKlaQIAAAAJ&amp;hl=en" aria-label="Full publication list on Google Scholar">[Full List]</a>
+                  <div id="publication-controls" hidden>
+                    <div class="publication-filter" role="group" aria-label="Filter publications">
+                      <strong>Filter:</strong>
+                      <button type="button" data-view="selected" aria-controls="publication-list" aria-pressed="true">Show selected</button> /
+                      <button type="button" data-view="date" aria-controls="publication-list" aria-pressed="false" title="Sort by first public release, newest first">Show by date</button> /
+                      <button type="button" data-view="topic" aria-controls="publication-list" aria-pressed="false">Show by topic</button>
+                    </div>
+                    <nav class="publication-topics" aria-label="Research Topics">
+                      <strong>Research Topics:</strong> <span id="topic-links"></span>
+                    </nav>
+                  </div>
                   <div style="font-size:small;margin-top:4px;">
                     (* Equal contribution, <sup>&dagger;</sup> Corresponding author)
                   </div>
@@ -189,16 +201,16 @@
           
           <table class="publications-table"
             style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-bottom:-20px;">
-            <tbody>
+            <tbody id="publication-list">
 
-              <tr>
+              <tr data-date="2026-08-03" data-topic="Video Understanding and Reasoning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="AdaThinkV/static/images/teaser.png" alt="AdaThinkV qualitative comparison">
                 </td>
                 <td class="pub-content-cell">
                   <papertitle>AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning</papertitle>
                   <div class="pub-authors">
-                    <strong>Jingqi Tian</strong>, Haoji Zhang, Lin Chen, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, Yansong Tang<sup>&dagger;</sup>
+                    <strong>Jingqi Tian</strong><sup>*</sup>, Haoji Zhang<sup>*</sup>, Lin Chen<sup>*</sup>, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, Yansong Tang<sup>&dagger;</sup>
                   </div>
                   <em><strong style="color:red">AAAI 2027</strong></em>
                   <div class="pub-links">
@@ -206,13 +218,13 @@
                     <a href="https://arxiv.org/pdf/2608.01980">[Paper]</a>
                     <a href="https://github.com/Trilarflagz/AdatokenV">[Code]</a>
                     <a href="https://trilarflagz.github.io/AdaThinkV/">[Project Page]</a>
-                    <button type="button" class="cite-link" data-citation="adathinkv" title="Cite AdaThinkV (BibTeX)" aria-label="Show BibTeX citation for AdaThinkV" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/adathinkv.bib" title="Cite AdaThinkV (BibTeX)" aria-label="Show BibTeX citation for AdaThinkV" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose AdaThinkV, an adaptive video-reasoning framework that learns when explicit reasoning is worth its generation cost.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2025-12-04" data-topic="Video Understanding and Reasoning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/videomem.png" alt="VideoMem framework overview (Figure 2)">
                 </td>
@@ -221,17 +233,17 @@
                   <div class="pub-authors">
                     Hongbo Jin<sup>*</sup>, <strong>Jingqi Tian</strong><sup>*</sup>, Jiayu Ding<sup>*</sup>, Qiaoman Zhang, Wenhao Zhang, Siyi Xie, Yang Liu, Sijie Cheng<sup>&dagger;</sup>
                   </div>
-                  <em><strong style="color:red">EMNLP 2026</strong></em>
+                  <em><strong style="color:red">Findings of EMNLP 2026</strong></em>
                   <div class="pub-links">
                     <a href="https://aclanthology.org/2026.findings-emnlp.100.pdf">[Paper]</a>
-                    <a href="https://aclanthology.org/2026.findings-emnlp.100/">[Project Page]</a>
-                    <button type="button" class="cite-link" data-citation="videomem" title="Cite VideoMem (BibTeX)" aria-label="Show BibTeX citation for VideoMem" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a href="https://aclanthology.org/2026.findings-emnlp.100/">[ACL Anthology]</a>
+                    <a class="cite-link" href="citations/videomem.bib" title="Cite VideoMem (BibTeX)" aria-label="Show BibTeX citation for VideoMem" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose VideoMem, an adaptive memory management framework for ultra-long video understanding.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2026-05-07" data-topic="Video Understanding and Reasoning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/visd.png" alt="visd">
                 </td>
@@ -246,28 +258,28 @@
                     <a href="https://arxiv.org/pdf/2605.06094">[Paper]</a>
                     <a href="https://github.com/Koreyoshi01/VISD">[Code]</a>
                     <a href="https://lkyyy111.github.io/VISD/">[Project Page]</a>
-                    <button type="button" class="cite-link" data-citation="visd" title="Cite VISD (BibTeX)" aria-label="Show BibTeX citation for VISD" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/visd.bib" title="Cite VISD (BibTeX)" aria-label="Show BibTeX citation for VISD" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose VISD, a structured self-distillation framework that strengthens video reasoning through reliable self-generated supervision.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2025-12-23" data-topic="Audio-Visual Learning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/ddavs.png" alt="ddavs">
                 </td>
                 <td class="pub-content-cell">
-                  <papertitle>Delayed Bidirectional Alignment via Disentangled Audio Semantics for AVS</papertitle>
+                  <papertitle>Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation</papertitle>
                   <div class="pub-authors">
                     <strong>Jingqi Tian</strong>, Yiheng Du, Haoji Zhang, Yuji Wang, Isaac Ning Lee, Xulong Bai, Tianrui Zhu, Jingxuan Niu, Yansong Tang<sup>&dagger;</sup>
                   </div>
                   <em><strong style="color:red">ECCV 2026</strong></em>
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2512.20117">[arXiv]</a>
-                    <a href="https://arxiv.org/pdf/2512.20117">[Paper]</a>
+                    <a href="https://doi.org/10.1007/978-3-032-37261-1_35">[Paper]</a>
                     <a href="https://github.com/Trilarflagz/DDAVS">[Code]</a>
                     <a href="./DDAVS/">[Project Page]</a>
-                    <button type="button" class="cite-link" data-citation="ddavs" title="Cite DDAVS (BibTeX)" aria-label="Show BibTeX citation for DDAVS" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/ddavs.bib" title="Cite DDAVS (BibTeX)" aria-label="Show BibTeX citation for DDAVS" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                   <!-- <p style="margin:5px 0 0 0;"> -->
                     We propose DDAVS, a disentangled audio semantics and delayed bidirectional alignment framework for audio-visual segmentation.
@@ -276,7 +288,7 @@
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2026-05-28" data-topic="Embodied and GUI Agents" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/safe-pruner.png" alt="SAFE-Pruner framework overview">
                 </td>
@@ -288,16 +300,16 @@
                   <em><strong style="color:red">ECCV 2026</strong></em>
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2605.29662">[arXiv]</a>
-                    <a href="https://arxiv.org/pdf/2605.29662">[Paper]</a>
+                    <a href="https://doi.org/10.1007/978-3-032-37362-5_9">[Paper]</a>
                     <a href="https://github.com/msssl/SAFE-Pruner">[Code]</a>
                     <a href="https://msssl.github.io/SAFE-Pruner/">[Project Page]</a>
-                    <button type="button" class="cite-link" data-citation="safe-pruner" title="Cite SAFE-Pruner (BibTeX)" aria-label="Show BibTeX citation for SAFE-Pruner" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/safe-pruner.bib" title="Cite SAFE-Pruner (BibTeX)" aria-label="Show BibTeX citation for SAFE-Pruner" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose SAFE-Pruner, a training-free, future-aware visual token pruning framework for efficient vision-language-action manipulation.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2026-11-23" data-topic="Embodied and GUI Agents" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/rmr-vla.png" alt="RMR-VLA tracking a hidden target across memory updates">
                 </td>
@@ -310,13 +322,13 @@
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2611.30145">[arXiv]</a>
                     <a href="https://arxiv.org/pdf/2611.30145">[Paper]</a>
-                    <button type="button" class="cite-link" data-citation="rmr-vla" title="Cite RMR-VLA (BibTeX)" aria-label="Show BibTeX citation for RMR-VLA" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/rmr-vla.bib" title="Cite RMR-VLA (BibTeX)" aria-label="Show BibTeX citation for RMR-VLA" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose RMR-VLA, which carries task state and subgoals across memory updates to guide long-horizon robotic manipulation.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2026-11-30" data-topic="Video Understanding and Reasoning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/diffrac.png" alt="DiffRAC architecture for counting repeated actions">
                 </td>
@@ -329,13 +341,13 @@
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2611.41907">[arXiv]</a>
                     <a href="https://arxiv.org/pdf/2611.41907">[Paper]</a>
-                    <button type="button" class="cite-link" data-citation="diffrac" title="Cite DiffRAC (BibTeX)" aria-label="Show BibTeX citation for DiffRAC" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/diffrac.bib" title="Cite DiffRAC (BibTeX)" aria-label="Show BibTeX citation for DiffRAC" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose DiffRAC, which uses temporal attention from a video diffusion model to estimate repetition rates and count actions.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2026-09-30" data-topic="Audio-Visual Learning">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/op-cad.png" alt="OP-CAD Figure 2: training framework overview">
                 </td>
@@ -348,13 +360,13 @@
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2609.39150">[arXiv]</a>
                     <a href="https://arxiv.org/pdf/2609.39150">[Paper]</a>
-                    <button type="button" class="cite-link" data-citation="op-cad" title="Cite OP-CAD (BibTeX)" aria-label="Show BibTeX citation for OP-CAD" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/op-cad.bib" title="Cite OP-CAD (BibTeX)" aria-label="Show BibTeX citation for OP-CAD" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose OP-CAD, an on-policy clean-audio distillation framework for robust audio-visual reasoning under acoustic interference.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2026-05-25" data-topic="Language Model Reasoning" data-selected>
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/context-cot.png" alt="Context-CoT data synthesis and filtering pipeline">
                 </td>
@@ -367,13 +379,13 @@
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2605.25354">[arXiv]</a>
                     <a href="https://arxiv.org/pdf/2605.25354">[Paper]</a>
-                    <button type="button" class="cite-link" data-citation="context-cot" title="Cite Context-CoT (BibTeX)" aria-label="Show BibTeX citation for Context-CoT" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/context-cot.bib" title="Cite Context-CoT (BibTeX)" aria-label="Show BibTeX citation for Context-CoT" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                     We propose Context-CoT, a reasoning-synthesis pipeline that improves context learning in open-source LLMs.
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2025-12-21" data-topic="Video Generation">
                 <td class="pub-figure-cell">
                   <img class="pub-figure" src="images/mag.png" alt="Memorize-and-Generate framework overview">
                 </td>
@@ -387,7 +399,7 @@
                     <a href="https://arxiv.org/abs/2512.18741">[arXiv]</a>
                     <a href="https://arxiv.org/pdf/2512.18741">[Paper]</a>
                     <a href="https://github.com/Xilluill/MAG">[Code]</a>
-                    <button type="button" class="cite-link" data-citation="mag" title="Cite Memorize-and-Generate (BibTeX)" aria-label="Show BibTeX citation for Memorize-and-Generate" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/memorize-and-generate.bib" title="Cite Memorize-and-Generate (BibTeX)" aria-label="Show BibTeX citation for Memorize-and-Generate" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                   <!-- <p style="margin:5px 0 0 0;">  -->
                     We explore MAG framework, which decouples memory and generation into independent tasks, aiming to enhance historical scene consistency while achieving efficient compression for GPU memory.
@@ -395,22 +407,21 @@
                 </td>
               </tr>
 
-              <tr>
+              <tr data-date="2024-12-02" data-topic="Embodied and GUI Agents" data-selected>
                 <td class="pub-figure-cell">
-                  <img class="pub-figure" src="images/ponder.png" alt="dise">
+                  <img class="pub-figure" src="images/ponder.png" alt="Ponder &amp; Press GUI agent framework">
                 </td>
                 <td class="pub-content-cell">
                   <papertitle>Ponder & Press: Advancing Visual GUI Agent towards General Computer Control</papertitle>
                   <div class="pub-authors">
-                    Yiqin Wang, Haoji Zhang, <strong>Jingqi Tian</strong>, Yansong Tang<sup>&dagger;</sup>
+                    Yiqin Wang<sup>*</sup>, Haoji Zhang<sup>*</sup>, <strong>Jingqi Tian</strong>, Yansong Tang<sup>&dagger;</sup>
                   </div>
-                  <em><strong style="color:red">ACL 2025</strong></em>
+                  <em><strong style="color:red">Findings of ACL 2025</strong></em>
                   <div class="pub-links">
                     <a href="https://arxiv.org/abs/2412.01268">[arXiv]</a>
                     <a href="https://aclanthology.org/2025.findings-acl.76/">[Paper]</a>
-                    <a href="https://invinciblewyq.github.io/ponder-press-page/">[Code]</a>
                     <a href="https://invinciblewyq.github.io/ponder-press-page/">[Project Page]</a>
-                    <button type="button" class="cite-link" data-citation="ponder-press" title="Cite Ponder &amp; Press (BibTeX)" aria-label="Show BibTeX citation for Ponder &amp; Press" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</button>
+                    <a class="cite-link" href="citations/ponder-and-press.bib" title="Cite Ponder &amp; Press (BibTeX)" aria-label="Show BibTeX citation for Ponder &amp; Press" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
                   </div>
                   <!-- <p style="margin:5px 0 0 0;">  -->
                     We propose Ponder & Press, a divide-and-conquer GUI agent framework that only relies on visual input to mimic human-like interaction with GUIs.
@@ -418,7 +429,120 @@
                 </td>
               </tr>
 
+              <tr data-date="2026-05-05" data-topic="Language Model Reasoning">
+                <td class="pub-figure-cell">
+                  <img class="pub-figure" src="images/dgpo.webp" alt="DGPO pipeline for token-level credit assignment" loading="lazy">
+                </td>
+                <td class="pub-content-cell">
+                  <papertitle>DGPO: Distribution Guided Policy Optimization for Fine Grained Credit Assignment</papertitle>
+                  <div class="pub-authors">
+                    Hongbo Jin, Rongpeng Zhu, Zhongjing Du, Xu Jiang, <strong>Jingqi Tian</strong>, Qiaoman Zhang, Jiayu Ding<sup>&dagger;</sup>
+                  </div>
+                  <em>Preprint, 2026</em>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2605.03327v2">[arXiv]</a>
+                    <a href="https://arxiv.org/pdf/2605.03327v2">[Paper]</a>
+                    <a class="cite-link" href="citations/dgpo.bib" aria-label="Show BibTeX citation for DGPO" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
+                  </div>
+                  DGPO assigns credit to individual reasoning tokens using entropy gating and a bounded measure of policy divergence.
+                </td>
+              </tr>
 
+              <tr data-date="2026-05-26" data-topic="Language Model Reasoning">
+                <td class="pub-figure-cell">
+                  <img class="pub-figure" src="images/contextguard.webp" alt="ContextGuard self-auditing pipeline" loading="lazy">
+                </td>
+                <td class="pub-content-cell">
+                  <papertitle>ContextGuard: Structured Self-Auditing for Context Learning in Language Models</papertitle>
+                  <div class="pub-authors">
+                    Hongbo Jin<sup>*</sup>, Chi Wang<sup>*</sup>, Haoran Tang, Zhongjing Du, Xu Jiang, <strong>Jingqi Tian</strong>, Qiaoman Zhang, Jiayu Ding<sup>&dagger;</sup>
+                  </div>
+                  <em>Preprint, 2026</em>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2605.26827">[arXiv]</a>
+                    <a href="https://arxiv.org/pdf/2605.26827">[Paper]</a>
+                    <a class="cite-link" href="citations/contextguard.bib" aria-label="Show BibTeX citation for ContextGuard" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
+                  </div>
+                  ContextGuard audits a draft answer against its context, checking for missed constraints before revising the response.
+                </td>
+              </tr>
+
+              <tr data-date="2026-12-01" data-topic="Video Generation">
+                <td class="pub-figure-cell">
+                  <img class="pub-figure" src="images/cohereworld.webp" alt="CohereWorld training with branched trajectories and camera loops" loading="lazy">
+                </td>
+                <td class="pub-content-cell">
+                  <papertitle>CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models</papertitle>
+                  <div class="pub-authors">
+                    Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou, <strong>Jingqi Tian</strong>, Cheng Chen, Kepan Nan, Chen Zhao, Zhennan Chen, Zhehan Kan, Yanlin Liu, FengJiao Chen, Xuezhi Cao, Wenming Yang<sup>&dagger;</sup>, Dingkang Liang
+                  </div>
+                  <em>Preprint, 2026</em>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2612.02452">[arXiv]</a>
+                    <a href="https://arxiv.org/pdf/2612.02452">[Paper]</a>
+                    <a href="https://archernsy.github.io/CohereWorld/">[Project Page]</a>
+                    <a class="cite-link" href="citations/cohereworld.bib" aria-label="Show BibTeX citation for CohereWorld" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
+                  </div>
+                  CohereWorld trains interactive world models to preserve scene geometry across different actions and recover familiar views during long rollouts.
+                </td>
+              </tr>
+
+              <tr data-date="2026-11-27" data-topic="Embodied and GUI Agents">
+                <td class="pub-figure-cell">
+                  <img class="pub-figure" src="images/robomite.webp" alt="Examples of the four cross-task dependencies in RoboMite" loading="lazy">
+                </td>
+                <td class="pub-content-cell">
+                  <papertitle>RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies</papertitle>
+                  <div class="pub-authors">
+                    Shilin Ma, Mu Lin, Chubin Zhang, Deyi Zhu, Geyi Fan, <strong>Jingqi Tian</strong>, Changyuan Wang, Xulong Bai, Xuantang Xiong<sup>&dagger;</sup>, Yansong Tang<sup>&dagger;</sup>
+                  </div>
+                  <em>Preprint, 2026</em>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2611.37041">[arXiv]</a>
+                    <a href="https://arxiv.org/pdf/2611.37041">[Paper]</a>
+                    <a class="cite-link" href="citations/robomite.bib" aria-label="Show BibTeX citation for RoboMite" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
+                  </div>
+                  RoboMite tests whether robots can use information from earlier interactions to complete later manipulation tasks.
+                </td>
+              </tr>
+
+              <tr data-date="2026-11-27" data-topic="Language Model Reasoning">
+                <td class="pub-figure-cell">
+                  <img class="pub-figure" src="images/cot-factory.webp" alt="CoT-Factory pipeline for reconstructing reasoning in agent trajectories" loading="lazy">
+                </td>
+                <td class="pub-content-cell">
+                  <papertitle>CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories</papertitle>
+                  <div class="pub-authors">
+                    Tianrui Zhu, Ximan Liu, Yong Liu<sup>&dagger;</sup>, Sule Bai, Shi-Yu Tian, Yuji Wang, <strong>Jingqi Tian</strong>, Yipeng Sun, Simiu Gu, Yansong Tang<sup>&dagger;</sup>
+                  </div>
+                  <em>Preprint, 2026</em>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2611.37703">[arXiv]</a>
+                    <a href="https://arxiv.org/pdf/2611.37703">[Paper]</a>
+                    <a class="cite-link" href="citations/cot-factory.bib" aria-label="Show BibTeX citation for CoT-Factory" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
+                  </div>
+                  CoT-Factory reconstructs intermediate reasoning from recorded agent actions to create training examples for long-horizon tasks.
+                </td>
+              </tr>
+
+              <tr data-date="2026-11-24" data-topic="Audio-Visual Learning">
+                <td class="pub-figure-cell">
+                  <img class="pub-figure" src="images/omniharness-rsi.webp" alt="OmniHarness-RSI framework for selecting modalities and locating evidence" loading="lazy">
+                </td>
+                <td class="pub-content-cell">
+                  <papertitle>OmniHarness-RSI: Modality-Aware Harness Evolution for Omnimodal Understanding</papertitle>
+                  <div class="pub-authors">
+                    Shilin Ma<sup>*</sup>, Xingming Shui<sup>*</sup>, Jinglin Chen, Zetong Zhao, <strong>Jingqi Tian</strong>, Deyi Zhu, Yansong Tang
+                  </div>
+                  <em>Preprint, 2026</em>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2611.32951">[arXiv]</a>
+                    <a href="https://arxiv.org/pdf/2611.32951">[Paper]</a>
+                    <a class="cite-link" href="citations/omniharness-rsi.bib" aria-label="Show BibTeX citation for OmniHarness-RSI" aria-haspopup="dialog" aria-controls="citation-modal">[Cite]</a>
+                  </div>
+                  OmniHarness-RSI improves omnimodal question answering by refining how an agent selects modalities, locates evidence, and uses perception tools.
+                </td>
+              </tr>
             </tbody>
           </table>
 
@@ -590,149 +714,11 @@
           <h2 id="citation-modal-title" class="citation-modal-title">BibTeX citation</h2>
           <button type="button" class="citation-modal-close" aria-label="Close citation">&times;</button>
         </div>
-        <pre id="citation-text"></pre>
+        <pre id="citation-text" aria-live="polite"></pre>
+        <a id="citation-file" download>Download BibTeX</a>
       </div>
     </dialog>
-    <script>
-      (function () {
-        const citations = {
-          'ddavs': `@misc{tian2026delayedbidirectionalalignmentdisentangled,
-      title={Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation},
-      author={Jingqi Tian and Yiheng Du and Haoji Zhang and Yuji Wang and Isaac Ning Lee and Xulong Bai and Tianrui Zhu and Jingxuan Niu and Yansong Tang},
-      year={2026},
-      eprint={2512.20117},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2512.20117}
-}`,
-          'videomem': `@inproceedings{jin-etal-2026-videomem,
-    title = "{V}ideo{M}em: Enhancing Ultra-Long Video Understanding via Adaptive Memory Management",
-    author = "Jin, Hongbo and Tian, Jingqi and Ding, Jiayu and Zhang, Qiaoman and Zhang, Wenhao and Xie, Siyi and Liu, Yang and Cheng, Sijie",
-    booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2026",
-    month = oct,
-    year = "2026",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2026.findings-emnlp.100/",
-    doi = "10.18653/2026.findings-emnlp.100",
-    pages = "2066--2081"
-}`,
-          'visd': `@misc{lin2026visdenhancingvideoreasoning,
-      title={VISD: Enhancing Video Reasoning via Structured Self-Distillation},
-      author={Hao Lin and Kunyang Lv and Xu Jiang and Jingqi Tian and Zhongjing Du and Jiayu Ding and Qiaoman Zhang and Hongbo Jin},
-      year={2026},
-      eprint={2605.06094},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2605.06094}
-}`,
-          'safe-pruner': `@misc{ma2026safeprunersemanticattentionguidedfutureaware,
-      title={SAFE-Pruner: Semantic Attention-Guided Future-Aware Token Pruning for Efficient Vision-Language-Action Manipulation},
-      author={Shilin Ma and Chubin Zhang and Changyuan Wang and Yuji Wang and Yue Wu and Zixuan Wang and Jingqi Tian and Zheng Zhu and Yansong Tang},
-      year={2026},
-      eprint={2605.29662},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2605.29662}
-}`,
-          'adathinkv': `@misc{tian2026adathinkvadaptivethinkingtokenefficient,
-      title={AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning},
-      author={Jingqi Tian and Haoji Zhang and Lin Chen and Hongbo Jin and Haonan Xu and Tianrui Zhu and Xingming Shui and Shilin Ma and Wenjing Yang and Yansong Tang},
-      year={2026},
-      eprint={2608.01980},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2608.01980}
-}`,
-          'rmr-vla': `@misc{du2026rmrvlarecurrentmemoryreasoning,
-      title={{RMR-VLA}: Recurrent Memory Reasoning for Vision-Language-Action Models},
-      author={Yiheng Du and Jingqi Tian and Xu Jiang and Jiexuan Zhang and Shuyu Wang and Zecheng Tang and Jian Zhang},
-      year={2026},
-      eprint={2611.30145},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2611.30145}
-}`,
-          'diffrac': `@misc{xiao2026diffracrepetitiveactioncounting,
-      title={{DiffRAC}: Repetitive Action Counting with Video Diffusion Motion Priors},
-      author={Junyuan Xiao and Guangmo Yi and Jingqi Tian and Cheng Chen and Lionel Z. Wang and Wenming Yang and Xinjie Li},
-      year={2026},
-      eprint={2611.41907},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2611.41907}
-}`,
-          'op-cad': `@misc{shui2026opcadonpolicycleanaudiodistillation,
-      title={OP-CAD: On-Policy Clean-Audio Distillation for Robust Audio-Visual Reasoning},
-      author={Xingming Shui and Dapeng Chen and Bowei Liu and Jingqi Tian and Minfu Li and Kun Yi and Jiapeng Hong and Yansong Tang},
-      year={2026},
-      eprint={2609.39150},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2609.39150}
-}`,
-          'mag': `@misc{zhu2025memorizeandgeneratelongtermconsistencyrealtime,
-      title={Memorize-and-Generate: Towards Long-Term Consistency in Real-Time Video Generation},
-      author={Tianrui Zhu and Shiyi Zhang and Zhirui Sun and Jingqi Tian and Yansong Tang},
-      year={2025},
-      eprint={2512.18741},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2512.18741}
-}`,
-          'context-cot': `@misc{jin2026contextcotenhancingcontextlearning,
-      title={Context-CoT: Enhancing Context Learning via High-Quality Reasoning Synthesis},
-      author={Hongbo Jin and Mingnan Zhu and Jingqi Tian and Xu Jiang and Zhongjing Du and Haoran Tang and Siyi Xie and Qiaoman Zhang and Jiayu Ding},
-      year={2026},
-      eprint={2605.25354},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2605.25354}
-}`,
-          'ponder-press': `@inproceedings{wang-etal-2025-ponder,
-    title = "Ponder {\\&} Press: Advancing Visual {GUI} Agent towards General Computer Control",
-    author = "Wang, Yiqin and Zhang, Haoji and Tian, Jingqi and Tang, Yansong",
-    booktitle = "Findings of the Association for Computational Linguistics: ACL 2025",
-    month = jul,
-    year = "2025",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2025.findings-acl.76/",
-    doi = "10.18653/v1/2025.findings-acl.76",
-    pages = "1461--1473"
-}`
-        };
-
-        const modal = document.getElementById('citation-modal');
-        const citationText = document.getElementById('citation-text');
-        const closeButton = modal.querySelector('.citation-modal-close');
-
-        function closeCitation() {
-          if (typeof modal.close === 'function') {
-            modal.close();
-          } else {
-            modal.removeAttribute('open');
-          }
-        }
-
-        document.querySelectorAll('.cite-link').forEach(function (trigger) {
-          trigger.addEventListener('click', function (event) {
-            event.preventDefault();
-            const citation = citations[trigger.dataset.citation];
-            if (!citation) return;
-            citationText.textContent = citation.trim();
-            if (typeof modal.showModal === 'function') {
-              modal.showModal();
-            } else {
-              modal.setAttribute('open', '');
-            }
-          });
-        });
-
-        closeButton.addEventListener('click', closeCitation);
-        modal.addEventListener('click', function (event) {
-          if (event.target === modal) closeCitation();
-        });
-      }());
-    </script>
+    <script src="publications.js"></script>
 </body>
 
 </html>

@@ -148,6 +148,60 @@ papertitle {
   white-space: nowrap;
 }
 
+.publication-filter,
+.publication-topics {
+  margin: 6px 0;
+  line-height: 1.6;
+}
+
+.publication-filter button {
+  border: 0;
+  padding: 0 2px;
+  background: transparent;
+  color: #1772d0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.publication-filter button[aria-pressed="true"] {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.publication-filter button:hover {
+  color: #f09228;
+}
+
+.publication-topics a {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.publication-topic-heading {
+  margin: 20px 20px 0;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #ddd;
+  font-size: 17px;
+}
+
+.first-release-date {
+  display: none;
+}
+
+#publication-list[data-view="date"] .first-release-date {
+  display: block;
+  margin-bottom: 3px;
+  color: #555;
+  font-size: 13px;
+}
+
+.publications-table .pub-content-cell[colspan="2"] {
+  width: 100%;
+  padding-inline: 20px;
+}
+
 .cite-link {
   margin: 0;
   padding: 0;
@@ -229,6 +283,11 @@ papertitle {
   line-height: 1.5;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+#citation-file {
+  display: inline-block;
+  margin-top: 12px;
 }
 
 name {
