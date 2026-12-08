@@ -179,10 +179,14 @@ papertitle {
 }
 
 .publication-topic-heading {
-  margin: 20px 20px 0;
-  padding-bottom: 5px;
-  border-bottom: 1px solid #ddd;
-  font-size: 17px;
+  margin: 24px 20px 6px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #b9c3ce;
+  color: #202124;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
 }
 
 .publications-table .pub-content-cell[colspan="2"] {

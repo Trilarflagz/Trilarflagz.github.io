@@ -3,28 +3,19 @@
   const controls = document.getElementById('publication-controls');
   const viewLinks = controls.querySelectorAll('[data-view]');
   const topicLinks = controls.querySelectorAll('#topic-links a');
-  const papers = Array.from(list.rows);
+  const papers = Array.from(list.querySelectorAll('tr[data-topic]'));
   const byDate = papers.slice().sort((a, b) => b.dataset.date.localeCompare(a.dataset.date));
   const topicHeaders = new Map();
 
-  for (const link of topicLinks) {
-    const heading = document.createElement('h3');
-    heading.id = link.hash.slice(1);
-    heading.className = 'publication-topic-heading';
-    heading.textContent = link.textContent;
-    heading.tabIndex = -1;
-
-    const row = document.createElement('tr');
-    const cell = row.insertCell();
-    cell.colSpan = 2;
-    cell.append(heading);
-    topicHeaders.set(heading.id, row);
+  for (const heading of list.querySelectorAll('.publication-topic-heading')) {
+    topicHeaders.set(heading.id, heading.closest('tr'));
   }
 
   function render(view) {
     if (view === 'topic') {
       const grouped = [];
       for (const [id, header] of topicHeaders) {
+        header.hidden = false;
         grouped.push(header, ...byDate.filter(paper => 'topic-' + paper.dataset.topic === id));
       }
       list.replaceChildren(...grouped);
