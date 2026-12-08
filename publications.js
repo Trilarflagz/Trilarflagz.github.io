@@ -2,15 +2,16 @@
   const list = document.getElementById('publication-list');
   const controls = document.getElementById('publication-controls');
   const viewLinks = controls.querySelectorAll('[data-view]');
+  const topicLinks = controls.querySelectorAll('#topic-links a');
   const papers = Array.from(list.rows);
   const byDate = papers.slice().sort((a, b) => b.dataset.date.localeCompare(a.dataset.date));
   const topicHeaders = new Map();
 
-  for (const link of controls.querySelectorAll('#topic-links a')) {
+  for (const link of topicLinks) {
     const heading = document.createElement('h3');
     heading.id = link.hash.slice(1);
     heading.className = 'publication-topic-heading';
-    heading.textContent = link.getAttribute('aria-label');
+    heading.textContent = link.textContent;
     heading.tabIndex = -1;
 
     const row = document.createElement('tr');
@@ -40,8 +41,10 @@
 
   function renderFromHash() {
     let id = location.hash.slice(1);
-    if (id === 'topic-video-understanding-and-reasoning' || id === 'topic-audio-visual-learning') {
-      id = 'topic-multimodal-understanding';
+    if (id === 'topic-multimodal-understanding') id = 'topic-video-understanding-and-reasoning';
+    for (const link of topicLinks) {
+      if (link.hash.slice(1) === id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
     }
     const topic = topicHeaders.get(id);
     if (topic) {
