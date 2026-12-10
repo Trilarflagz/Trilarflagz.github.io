@@ -30,13 +30,18 @@
     }
   }
 
+  const previousTopicIds = new Map([
+    ['topic-image-and-video-understanding', 'topic-multimodal-reasoning'],
+    ['topic-video-understanding-and-reasoning', 'topic-multimodal-reasoning'],
+    ['topic-multimodal-understanding', 'topic-multimodal-reasoning'],
+    ['topic-benchmarks-and-evaluation', 'topic-multimodal-reasoning'],
+    ['topic-audio-visual-learning', 'topic-spatiotemporal-perception'],
+    ['topic-embodied-and-gui-agents', 'topic-robotics']
+  ]);
+
   function renderFromHash() {
-    let id = location.hash.slice(1);
-    if (['topic-video-understanding-and-reasoning', 'topic-multimodal-understanding', 'topic-benchmarks-and-evaluation'].includes(id)) {
-      id = 'topic-image-and-video-understanding';
-    } else if (id === 'topic-embodied-and-gui-agents') {
-      id = 'topic-robotics';
-    }
+    const hash = location.hash.slice(1);
+    const id = previousTopicIds.get(hash) || hash;
     for (const link of topicLinks) {
       if (link.hash.slice(1) === id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
