@@ -32,8 +32,8 @@
 
   function renderFromHash() {
     let id = location.hash.slice(1);
-    if (id === 'topic-video-understanding-and-reasoning' || id === 'topic-audio-visual-learning') {
-      id = 'topic-multimodal-understanding';
+    if (['topic-video-understanding-and-reasoning', 'topic-multimodal-understanding', 'topic-benchmarks-and-evaluation'].includes(id)) {
+      id = 'topic-image-and-video-understanding';
     } else if (id === 'topic-embodied-and-gui-agents') {
       id = 'topic-robotics';
     }
